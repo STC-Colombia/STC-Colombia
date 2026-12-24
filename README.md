@@ -185,3 +185,94 @@ Nuestro propósito es contribuir a la continuidad operativa, la productividad y 
 
 <hr>
 
+
+<h2 align="center">Nuestros proyectos</h2>
+
+<p align="center">
+  Desarrollamos soluciones tecnológicas orientadas a la
+  transformación digital y las necesidades de nuestros clientes.
+</p>
+
+<h3 align="center">Proyectos en desarrollo</h3>
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <h3>🏥 SGC</h3>
+      <strong>Sistema de Gestión de Clínica</strong>
+      <br><br>
+      <img src="https://img.shields.io/badge/Estado-En_desarrollo-D97706?style=for-the-badge" alt="En desarrollo">
+      <p>
+        Aplicativo web orientado a la gestión administrativa
+        y operativa de clínicas, pacientes y citas.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+      </p>
+      <sub>🔒 Código fuente de acceso restringido</sub>
+    </td>
+  </tr>
+</table>
+
+<h3 align="center">Proyectos planificados</h3>
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <h3>🌐 Sitio web corporativo de STC</h3>
+      <strong>Proyecto institucional</strong>
+      <br><br>
+      <img src="https://img.shields.io/badge/Estado-Planificado-64748B?style=for-the-badge" alt="Planificado">
+      <p>
+        Plataforma web corporativa para la presentación
+        de servicios, soluciones tecnológicas y canales
+        de atención.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3">
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+      </p>
+    </td>
+  </tr>
+</table>
+
+<h3 align="center">Próximos proyectos</h3>
+
+<table align="center">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>📱 Desarrollo móvil</h3>
+      <p>
+        Desarrollo de aplicaciones móviles nativas
+        para dispositivos Android.
+      </p>
+      <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=black" alt="Android Studio">
+      <br><br>
+      <img src="https://img.shields.io/badge/Estado-Planificado-64748B?style=for-the-badge" alt="Planificado">
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>📱 Desarrollo multiplataforma</h3>
+      <p>
+        Desarrollo de aplicaciones móviles mediante
+        tecnologías multiplataforma.
+      </p>
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
+      <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart">
+      <br><br>
+      <img src="https://img.shields.io/badge/Estado-Planificado-64748B?style=for-the-badge" alt="Planificado">
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <strong>Tecnología que impulsa tu negocio</strong>
+</p>
+
+<hr>
+
+
