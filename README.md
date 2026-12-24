@@ -276,3 +276,120 @@ Nuestro propósito es contribuir a la continuidad operativa, la productividad y 
 <hr>
 
 
+<h2 align="center">¿Por qué elegir STC?</h2>
+
+<p align="center">
+  Nuestro compromiso va más allá de ofrecer soluciones tecnológicas.
+  Buscamos construir relaciones de confianza con nuestros clientes.
+</p>
+
+<table align="center">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>🛡️ Seguridad y confidencialidad</h3>
+      <p>Protección y manejo responsable de la información.</p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>🎧 Atención personalizada</h3>
+      <p>Acompañamiento orientado a las necesidades de cada cliente.</p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <h3>📋 Documentación técnica</h3>
+      <p>Organización y trazabilidad de nuestros servicios y proyectos.</p>
+    </td>
+    <td align="center" valign="top">
+      <h3>💡 Innovación tecnológica</h3>
+      <p>Actualización continua de conocimientos y herramientas.</p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <h3>⚙️ Soluciones a medida</h3>
+      <p>Soluciones adaptadas a los requerimientos de cada cliente.</p>
+    </td>
+    <td align="center" valign="top">
+      <h3>🤝 Compromiso con el cliente</h3>
+      <p>Responsabilidad, transparencia y calidad en nuestros servicios.</p>
+    </td>
+  </tr>
+</table>
+
+<hr>
+
+<h2 align="center">Cobertura y atención</h2>
+
+<p align="center">
+  Brindamos soluciones tecnológicas a personas, empresas
+  y organizaciones mediante diferentes modalidades de atención.
+</p>
+
+<table align="center">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>📍 Atención presencial</h3>
+      <p>Barranquilla y Atlántico</p>
+      <p>Servicios técnicos y visitas previamente agendadas.</p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>🌐 Atención remota</h3>
+      <p>Cobertura nacional</p>
+      <p>Soporte y asistencia tecnológica a distancia.</p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <sub>Servicios sujetos a disponibilidad y agendamiento previo.</sub>
+</p>
+
+<hr>
+
+<h2 align="center">Conéctate con nosotros</h2>
+
+<p align="center">
+  ¿Necesitas soporte tecnológico o tienes un proyecto en mente?
+  Estamos para ayudarte.
+</p>
+
+<p align="center">
+  <a href="https://wa.me/573136197688">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
+  </a>
+  <a href="tel:+573136197688">
+    <img src="https://img.shields.io/badge/Llamadas-1565C0?style=for-the-badge" alt="Llamadas">
+  </a>
+  <a href="mailto:serviteco2310@gmail.com">
+    <img src="https://img.shields.io/badge/Correo_electrónico-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo electrónico">
+  </a>
+</p>
+
+<hr>
+
+<div align="center">
+
+  <h2>STC | Servicio Técnico de Computadores</h2>
+
+  <p>
+    <strong><em>Tecnología que impulsa tu negocio</em></strong>
+  </p>
+
+  <p>📍 Barranquilla, Atlántico - Colombia 🇨🇴</p>
+
+  <p>
+    📞 <a href="https://wa.me/573136197688">+57 313 619 7688</a>
+    <br>
+    ✉️ <a href="mailto:serviteco2310@gmail.com">serviteco2310@gmail.com</a>
+  </p>
+
+  <hr>
+
+  <p>
+    <sub>© 2026 STC. Todos los derechos reservados.</sub>
+  </p>
+
+</div>
+
+
+
