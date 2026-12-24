@@ -120,3 +120,68 @@ Nuestro propósito es contribuir a la continuidad operativa, la productividad y 
   <img src="https://img.shields.io/badge/Diagnóstico-6A1B9A?style=for-the-badge" alt="Diagnóstico">
   <img src="https://img.shields.io/badge/Optimización-00897B?style=for-the-badge" alt="Optimización">
 </p><hr>
+
+<h2 align="center">Nuestra metodología de trabajo</h2>
+
+<p align="center">
+  Aplicamos procesos organizados y orientados a la calidad,
+  la seguridad y la satisfacción de nuestros clientes.
+</p>
+
+<table align="center">
+  <tr>
+    <td width="50%" align="center">
+      <h3>🖥️ Soporte y mantenimiento tecnológico</h3>
+    </td>
+    <td width="50%" align="center">
+      <h3>💻 Diseño y desarrollo web y móvil</h3>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <p>📋</p>
+      <strong>Recepción de la solicitud</strong>
+      <p>↓</p>
+      <p>🔍</p>
+      <strong>Diagnóstico técnico</strong>
+      <p>↓</p>
+      <p>📄</p>
+      <strong>Propuesta de solución</strong>
+      <p>↓</p>
+      <p>🛠️</p>
+      <strong>Ejecución del servicio</strong>
+      <p>↓</p>
+      <p>✅</p>
+      <strong>Verificación y pruebas</strong>
+      <p>↓</p>
+      <p>🤝</p>
+      <strong>Entrega y acompañamiento</strong>
+    </td>
+    <td align="center" valign="top">
+      <p>📋</p>
+      <strong>Análisis de requerimientos</strong>
+      <p>↓</p>
+      <p>🎨</p>
+      <strong>Diseño y prototipado</strong>
+      <p>↓</p>
+      <p>💻</p>
+      <strong>Desarrollo de software</strong>
+      <p>↓</p>
+      <p>🧪</p>
+      <strong>Pruebas y validaciones</strong>
+      <p>↓</p>
+      <p>🚀</p>
+      <strong>Implementación</strong>
+      <p>↓</p>
+      <p>🔄</p>
+      <strong>Soporte y evolución</strong>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <strong>Calidad · Seguridad · Innovación · Mejora continua</strong>
+</p>
+
+<hr>
+
